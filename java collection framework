@@ -1,0 +1,136 @@
+import java.util.ArrayList;
+import java.util.Collections;
+
+public class KthSmallestArrayList {
+
+    public static void main(String[] args) {
+
+        
+        ArrayList<Integer> list = new ArrayList<>();
+
+        list.add(10);
+        list.add(4);
+        list.add(15);
+        list.add(2);
+        list.add(8);
+
+        int k = 3; 
+
+      
+        Collections.sort(list);
+
+      
+        System.out.println("Kth smallest element: " + list.get(k - 1));
+    }
+}
+import java.util.TreeMap;
+
+public class WordFrequencyTreeMap {
+
+    public static void main(String[] args) {
+
+        String text = "java is easy java is powerful";
+
+        String[] words = text.split(" ");
+
+        
+        TreeMap<String, Integer> map = new TreeMap<>();
+
+        for (String word : words) {
+
+            if (map.containsKey(word)) {
+                map.put(word, map.get(word) + 1);
+            } else {
+                map.put(word, 1);
+            }
+        }
+
+        System.out.println(map);
+    }
+}
+
+import java.util.PriorityQueue;
+import java.util.Comparator;
+
+public class PriorityQueueStackQueue {
+
+    public static void main(String[] args) {
+
+        
+        PriorityQueue<Integer> stack =
+                new PriorityQueue<>(Comparator.reverseOrder());
+
+        stack.add(1);
+        stack.add(2);
+        stack.add(3);
+
+        System.out.println("Stack pop: " + stack.poll());
+
+        
+        PriorityQueue<Integer> queue = new PriorityQueue<>();
+
+        queue.add(10);
+        queue.add(20);
+        queue.add(30);
+
+        System.out.println("Queue poll: " + queue.poll());
+    }
+}
+import java.util.TreeMap;
+
+class Student {
+    int id;
+    String name;
+    double cgpa;
+
+    Student(int id, String name, double cgpa) {
+        this.id = id;
+        this.name = name;
+        this.cgpa = cgpa;
+    }
+
+    public String toString() {
+        return name + " | CGPA: " + cgpa;
+    }
+}
+
+public class StudentTreeMap {
+
+    public static void main(String[] args) {
+
+        TreeMap<Integer, Student> students = new TreeMap<>();
+
+        students.put(101, new Student(101, "Rafi", 3.50));
+        students.put(103, new Student(103, "Nabil", 3.80));
+        students.put(102, new Student(102, "Sami", 3.60));
+
+        System.out.println(students);
+    }
+}
+import java.util.LinkedList;
+
+public class LinkedListEquality {
+
+    public static void main(String[] args) {
+
+        LinkedList<Integer> list1 = new LinkedList<>();
+        LinkedList<Integer> list2 = new LinkedList<>();
+
+        list1.add(1);
+        list1.add(2);
+        list1.add(3);
+
+        list2.add(1);
+        list2.add(2);
+        list2.add(3);
+
+        
+        if (list1.equals(list2)) {
+            System.out.println("LinkedLists are equal");
+        } else {
+            System.out.println("LinkedLists are not equal");
+        }
+    }
+}
+
+
